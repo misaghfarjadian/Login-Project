@@ -1,0 +1,53 @@
+body {
+    background-color: #f0f0f0;
+    text-align: center;
+    font-family: poppins;
+}
+
+.frame {
+    border-radius: 15px;
+    padding: 1em;
+    width: 30vw;
+    margin: 20vh auto;
+    height: 50vh;
+}
+
+.main {
+    background-color: #fff;
+}
+
+input {
+    width: 70%;
+    padding: 10px;
+    border-radius: 20px;
+    border: 1px #000 solid;
+    background-color: rgb(221, 221, 221);
+}
+
+.login-submit {
+    background-color: green;
+    color: #fff;
+}
+
+.login-submit:hover {
+    color: green;
+    background-color: white;
+    border: 1px green solid;
+}
+
+.success {
+    background-color: green;
+}
+
+.fail {
+    background-color: yellow;
+}
+
+.alert {
+    color: red;
+    font-size: 20px;
+}
+
+.align-left {
+    text-align: left !important;
+}
